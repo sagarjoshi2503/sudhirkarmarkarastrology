@@ -9,7 +9,7 @@ export const pages = [
     description: 'Have a janam kundli cast by hand by Sudhir Karmarkar, Vedic astrologer in Nagpur since 1975. What a kundli shows, what details you need and how to order one.',
     serviceType: 'Kundli making (birth chart)',
     h1: 'Kundli Making in Nagpur',
-    lead: 'A janam kundli is the starting point for every reading. Sudhir Karmarkar casts and studies each one by hand, then explains it to you in plain language by phone or WhatsApp.',
+    lead: 'A janam kundli is the starting point for every reading. Sudhir Karmarkar casts and studies each one by hand, then explains it to you in plain language, in person in Nagpur by appointment, or by phone or WhatsApp.',
     body: `
 <h2>What a janam kundli shows</h2>
 <p>A janam kundli, or birth chart, is a map of the sky at the moment and place you were born. In Vedic astrology it is read through a few main parts:</p>
@@ -31,7 +31,7 @@ export const pages = [
 <p>The time matters because the lagna changes roughly every two hours. A birth recorded near one of those changes can fall under a different ascendant, which shifts every house in the chart. A hospital record or birth certificate is a good place to check.</p>
 
 <h2>How it is prepared</h2>
-<p>Once you send your details, Sudhirji casts the chart and studies it before your call. During the call he goes through the planetary positions, dashas and any doshas with you. Where a remedy is genuinely called for, he will say so. Where it isn't, he will say that too.</p>
+<p>Once you send your details, Sudhirji casts the chart and studies it before you speak. He then goes through the planetary positions, dashas and any doshas with you, in person or on a call. Where a remedy is genuinely called for, he will say so. Where it isn't, he will say that too.</p>
 
 <h2>When families ask for a kundli</h2>
 <p>Many families have a first kundli made after a child is born. Others need one before starting to look for a marriage match, or want a chart read again when facing a decision about work or family. If the kundli is for a marriage, see <a href="/kundli-milan/">kundli milan</a>. If you already have a kundli and want it read, see <a href="/astrology-consultation/">astrology consultation</a>.</p>`,
@@ -77,16 +77,16 @@ export const pages = [
   <li>Time of birth</li>
   <li>Place of birth</li>
 </ul>
-<p>Send these by phone or WhatsApp. Sudhirji studies both charts first and then goes through them with you on a call. If either person does not have a chart yet, see <a href="/kundli-making/">kundli making</a>.</p>`,
+<p>Send these by phone or WhatsApp. Sudhirji studies both charts first and then goes through them with you, in person in Nagpur by appointment or on a call. If either person does not have a chart yet, see <a href="/kundli-making/">kundli making</a>.</p>`,
   },
   {
     slug: 'astrology-consultation',
     crumb: 'Astrology Consultation',
-    title: 'Astrology Consultation by Phone & WhatsApp Across India',
-    description: 'Speak with Sudhir Karmarkar, a Vedic astrologer in Nagpur with 50+ years of experience, by phone or WhatsApp from anywhere in India. Career, marriage, timing.',
+    title: 'Astrology Consultation in Nagpur, by Phone or WhatsApp',
+    description: 'Consult Sudhir Karmarkar, a Vedic astrologer with 50+ years of experience, in person in Nagpur by appointment, or by phone or WhatsApp across India.',
     serviceType: 'Astrology consultation and life guidance',
-    h1: 'Astrology Consultation by Phone and WhatsApp',
-    lead: 'Sudhir Karmarkar is based in Nagpur and consults with people across India. You speak with him directly, after he has studied your chart.',
+    h1: 'Astrology Consultation in Nagpur, by Phone or WhatsApp',
+    lead: 'Sudhir Karmarkar meets people in person in Nagpur, by appointment only, and speaks with others across India by phone or WhatsApp. You talk to him directly, after he has studied your chart.',
     body: `
 <h2>What people ask about</h2>
 <ul>
@@ -100,12 +100,12 @@ export const pages = [
 <h2>How a consultation works</h2>
 <ol>
   <li><strong>Send your details.</strong> Share your date, time and place of birth by phone or WhatsApp, or send your existing kundli.</li>
-  <li><strong>Your chart is studied.</strong> Sudhirji works through it by hand before the call.</li>
-  <li><strong>You talk it through.</strong> The conversation is by phone or WhatsApp voice call, at a time that suits you.</li>
+  <li><strong>Your chart is studied.</strong> Sudhirji works through it by hand before you speak.</li>
+  <li><strong>You talk it through.</strong> Meet in person in Nagpur by appointment, or speak by phone or WhatsApp voice call.</li>
   <li><strong>You get practical guidance.</strong> This covers timing, and remedies only where they are genuinely called for.</li>
 </ol>
 
-<h2>Getting the most from the call</h2>
+<h2>Getting the most from your consultation</h2>
 <ul>
   <li>Decide on the one or two questions that matter most to you.</li>
   <li>Check your birth time against a hospital record or birth certificate if you can.</li>
@@ -113,7 +113,7 @@ export const pages = [
 </ul>
 
 <h2>In Nagpur or anywhere in India</h2>
-<p>Because the consultation is by phone or WhatsApp, it works the same way whether you live in Nagpur, elsewhere in Maharashtra or in another state. The reading depends on your place of birth, not on where you are now.</p>
+<p>In Nagpur, you can meet Sudhirji in person. Visits are by appointment only, so please call or WhatsApp first to fix a time. If you live elsewhere in Maharashtra or in another state, the same consultation takes place by phone or WhatsApp. The reading depends on your place of birth, not on where you are now.</p>
 <p>Astrology offers perspective. For medical, legal or financial matters, please also speak with a qualified professional.</p>`,
   },
 ];
